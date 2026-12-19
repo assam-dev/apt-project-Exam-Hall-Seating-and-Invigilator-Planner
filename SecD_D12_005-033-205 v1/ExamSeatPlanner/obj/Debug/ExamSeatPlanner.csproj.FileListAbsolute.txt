@@ -1,0 +1,7 @@
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.exe.config
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.exe
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.pdb
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.csproj.AssemblyReference.cache
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.csproj.CoreCompileInputs.cache
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.exe
+C:\Users\IT-LINKS\Desktop\apt proj\SecD_D12_005-033-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.pdb
