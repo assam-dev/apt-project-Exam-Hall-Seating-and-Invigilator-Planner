@@ -1,7 +1,0 @@
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.csproj.AssemblyReference.cache
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.csproj.CoreCompileInputs.cache
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.exe.config
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.exe
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\bin\Debug\ExamSeatPlanner.pdb
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.exe
-C:\Users\IT-LINKS\Desktop\D-12\SecD_D12_Roll1_Roll2_Roll3\SecD_D12_24014119-005_24014119-033_24014119-205\ExamSeatPlanner\obj\Debug\ExamSeatPlanner.pdb
